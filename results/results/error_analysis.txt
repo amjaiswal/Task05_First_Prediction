@@ -1,0 +1,14 @@
+Error Analysis
+
+1. The Logistic Regression model achieved higher accuracy than the baseline model.
+
+2. Some employee attrition cases were incorrectly classified due to overlapping feature values.
+
+3. Class imbalance (more "No" than "Yes") may have affected prediction performance.
+
+4. Feature scaling using StandardScaler improved model convergence and performance.
+
+5. Future improvements:
+   - Try Decision Tree or Random Forest.
+   - Perform feature selection.
+   - Handle class imbalance using SMOTE or class weights.

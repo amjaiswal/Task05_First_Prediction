@@ -1,0 +1,2 @@
+Baseline Accuracy: 0.8673469387755102
+Model Accuracy: 0.8843537414965986
